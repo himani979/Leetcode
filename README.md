@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/himani979/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/himani979/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/himani979/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/himani979/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/himani979/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/himani979/Leetcode/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/himani979/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Ternary Search
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/himani979/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/himani979/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/himani979/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Number Theory
 |  |
 | ------- |
